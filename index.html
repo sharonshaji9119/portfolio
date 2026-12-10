@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="progress" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="bar">
@@ -25,18 +26,22 @@
 
   <main id="main">
     <section class="hero" id="top">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="hero__in">
       <p class="hero__lede">B.Tech computer science graduate, learning security from both sides.</p>
-      <h1 class="hero__name">Sharon<br>Shaji</h1>
+      <h1 class="hero__name" aria-label="Sharon Shaji"><span data-split>Sharon</span><br><span data-split>Shaji</span></h1>
       <p class="hero__tag">Aspiring security engineer building skills in the open.</p>
 
       <div class="switch" role="radiogroup" aria-label="Choose a viewpoint">
         <button type="button" role="radio" aria-checked="true" data-set="offense">Attacker view</button>
         <button type="button" role="radio" aria-checked="false" data-set="defense">Defender view</button>
       </div>
-      <p class="hero__line" aria-live="polite" id="modeLine">I learn how systems break.</p>
+      <p class="hero__line"><span id="modeLine" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span><span class="sr" id="modeSr" aria-live="polite">I learn how systems break.</span></p>
+      <p class="hero__hint" id="hint">Move your cursor over the network. Click to send a scan.</p>
+      </div>
     </section>
 
-    <section class="block" id="about">
+    <section class="block reveal" id="about">
       <h2>About</h2>
       <div class="prose">
         <p>I finished my B.Tech in computer science and I'm now doing the OCSP course at Offenso Hackers Academy in Kochi. Most of what I practise comes in pairs: for every technique I learn to attack with, I try to learn what it looks like from the defending side.</p>
@@ -44,7 +49,7 @@
       </div>
     </section>
 
-    <section class="block" id="skills">
+    <section class="block reveal" id="skills">
       <h2>Skills, in pairs</h2>
       <p class="block__intro">Each row is one area. The left side is how I practise attacking it, the right is how I learn to catch it. Use the switch above to highlight one side.</p>
       <div class="pairs" role="table" aria-label="Skills as attack and defense pairs">
@@ -76,7 +81,7 @@
       </div>
     </section>
 
-    <section class="block" id="projects">
+    <section class="block reveal" id="projects">
       <h2>Projects</h2>
       <p class="block__intro">I'm still building these. Each one will link to a write-up on GitHub when it's finished.</p>
       <ul class="projects">
@@ -99,7 +104,7 @@
       <p class="more"><a href="https://github.com/sharonshaji9119" rel="noopener">See my repositories on GitHub</a></p>
     </section>
 
-    <section class="block" id="education">
+    <section class="block reveal" id="education">
       <h2>Education</h2>
       <ol class="timeline">
         <li>
@@ -113,7 +118,7 @@
       </ol>
     </section>
 
-    <section class="block contact" id="contact">
+    <section class="block reveal contact" id="contact">
       <h2>Contact</h2>
       <p class="block__intro">Open to entry-level and internship roles in security. The quickest way to reach me is email.</p>
       <a class="mail" href="mailto:sharonshaji9119@gmail.com">sharonshaji9119@gmail.com</a>
