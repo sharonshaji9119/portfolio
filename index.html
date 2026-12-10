@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="offense">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sharon Shaji · Aspiring security engineer</title>
+  <meta name="description" content="Portfolio of Sharon Shaji, a B.Tech computer science graduate learning offensive and defensive cybersecurity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="bar__name" href="#top">Sharon Shaji</a>
+    <nav aria-label="Main">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="hero__lede">B.Tech computer science graduate, learning security from both sides.</p>
+      <h1 class="hero__name">Sharon<br>Shaji</h1>
+      <p class="hero__tag">Aspiring security engineer building skills in the open.</p>
+
+      <div class="switch" role="radiogroup" aria-label="Choose a viewpoint">
+        <button type="button" role="radio" aria-checked="true" data-set="offense">Attacker view</button>
+        <button type="button" role="radio" aria-checked="false" data-set="defense">Defender view</button>
+      </div>
+      <p class="hero__line" aria-live="polite" id="modeLine">I learn how systems break.</p>
+    </section>
+
+    <section class="block" id="about">
+      <h2>About</h2>
+      <div class="prose">
+        <p>I finished my B.Tech in computer science and I'm now doing the OCSP course at Offenso Hackers Academy in Kochi. Most of what I practise comes in pairs: for every technique I learn to attack with, I try to learn what it looks like from the defending side.</p>
+        <p>I'm early in my career, so this page shows what I'm learning and what I build next. I'm looking for an entry-level or internship role in security.</p>
+      </div>
+    </section>
+
+    <section class="block" id="skills">
+      <h2>Skills, in pairs</h2>
+      <p class="block__intro">Each row is one area. The left side is how I practise attacking it, the right is how I learn to catch it. Use the switch above to highlight one side.</p>
+      <div class="pairs" role="table" aria-label="Skills as attack and defense pairs">
+        <div class="pairs__head" role="row">
+          <span role="columnheader">Area</span>
+          <span role="columnheader" class="off">Attack</span>
+          <span role="columnheader" class="def">Defend</span>
+        </div>
+        <div class="pairs__row" role="row">
+          <span role="rowheader" class="area">Network security</span>
+          <span role="cell" class="off">Mapping hosts and services with Nmap.</span>
+          <span role="cell" class="def">Spotting those scans in Wireshark captures and firewall logs.</span>
+        </div>
+        <div class="pairs__row" role="row">
+          <span role="rowheader" class="area">Web applications</span>
+          <span role="cell" class="off">Testing for OWASP Top 10 flaws with Burp Suite.</span>
+          <span role="cell" class="def">Reading web server logs and understanding how input should be validated.</span>
+        </div>
+        <div class="pairs__row" role="row">
+          <span role="rowheader" class="area">Linux and scripting</span>
+          <span role="cell" class="off">Python and Bash helpers for recon and repetitive testing.</span>
+          <span role="cell" class="def">Python and Bash scripts that parse logs and flag odd activity.</span>
+        </div>
+        <div class="pairs__row" role="row">
+          <span role="rowheader" class="area">Monitoring and response</span>
+          <span role="cell" class="off">Knowing which actions leave traces behind.</span>
+          <span role="cell" class="def">SIEM log analysis and first-level incident triage.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <h2>Projects</h2>
+      <p class="block__intro">I'm still building these. Each one will link to a write-up on GitHub when it's finished.</p>
+      <ul class="projects">
+        <li>
+          <h3>Port scan detector</h3>
+          <p>Run Nmap against a lab VM, then write a Python script that finds the same scan in the logs.</p>
+          <span class="status">Planned</span>
+        </li>
+        <li>
+          <h3>Home lab with a SIEM</h3>
+          <p>Attacker and victim virtual machines sending logs to one dashboard, with alerts I write myself.</p>
+          <span class="status">Planned</span>
+        </li>
+        <li>
+          <h3>Web app vulnerability write-up</h3>
+          <p>Find and document one flaw in a deliberately vulnerable app, with the fix and how to detect it.</p>
+          <span class="status">Planned</span>
+        </li>
+      </ul>
+      <p class="more"><a href="https://github.com/sharonshaji9119" rel="noopener">See my repositories on GitHub</a></p>
+    </section>
+
+    <section class="block" id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li>
+          <h3>B.Tech, Computer Science</h3>
+          <p>Graduated.</p>
+        </li>
+        <li>
+          <h3>OCSP course, Offenso Hackers Academy</h3>
+          <p>Kochi. In progress, covering offensive and defensive security.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block contact" id="contact">
+      <h2>Contact</h2>
+      <p class="block__intro">Open to entry-level and internship roles in security. The quickest way to reach me is email.</p>
+      <a class="mail" href="mailto:sharonshaji9119@gmail.com">sharonshaji9119@gmail.com</a>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/sharon-shaji01" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sharonshaji9119" rel="noopener">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">© <span id="year">2026</span> Sharon Shaji</footer>
+  <script src="script.js"></script>
+</body>
+</html>
